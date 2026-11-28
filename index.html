@@ -730,7 +730,7 @@ window.__startApp = () => {
     }
     return shuffle(out);
   }
-  const unitTitle = (s, n) => (s.units.find(u => u.n === n) || {}).title || '';
+  const unitTitle = (s, n) => (s.units.find(u => u.n === n) || {}).title || (s.resumen && s.resumen.titles && s.resumen.titles[n]) || '';
   const testKey = src => src.sid + ':' + (src.mode === 'unit' ? 'T' + src.unit : src.mode);
   const wrongIn = s => s.all.filter(q => store.wrong[q.id]);
   function vibrate(ms) { try { if (navigator.vibrate) navigator.vibrate(ms); } catch (e) { /* no disponible */ } }
