@@ -1,5 +1,5 @@
 // Service worker: la app funciona sin conexión y se actualiza sola al haber versión nueva.
-const CACHE = 'tipotest-b2-836049228d';
+const CACHE = 'tipotest-b2-29ac05e07a';
 const ASSETS = ['./', './index.html', './datos.json', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting()));

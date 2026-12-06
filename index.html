@@ -864,7 +864,7 @@ window.__startApp = () => {
       '<ul class="stack">' + cards + '</ul></section>' +
       resumenes +
       (recent ? '<section style="display:grid;gap:14px"><div class="sec-head"><h2>Últimos resultados</h2></div><div class="recent">' + recent + '</div></section>' : '') +
-      '<p class="foot">Cada punto de una tarjeta es un tema: blanco si tiene preguntas, con halo si lo has aprobado aquí y apagado si aún no has hecho esa autoevaluación en el campus. Extraído el ' + esc(fechaES(DATA.extraido)) + '. Tus notas se guardan solo en este dispositivo.</p>' +
+      '<p class="foot">Cada punto de una tarjeta es un tema: blanco si tiene preguntas, con halo si lo has aprobado aquí y apagado si aún no has hecho esa autoevaluación en el campus. Última extracción del campus: ' + esc(fechaES(DATA.extraido)) + '. Tus notas se guardan solo en este dispositivo.</p>' +
       '<p class="ver">Versión ' + esc(DATA.version || '') + '</p>' +
       '</main>';
   }
